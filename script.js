@@ -18,16 +18,16 @@ const CONFIG = {
   // DATA ACARA
   eventDateText: "Rabu, 2 September 2026",
 
-  eventTime: "8.00 WITA – selesai",
+  eventTime: "9.00 WITA – selesai",
 
   eventDateTime: "2026-09-02T08:00:00+08:00",
 
   venue: "Gria Giri Jati Soetha Sentana",
 
-  address: "Jl. Nusantara no. 123 Brahmana Bukit Bangli",
+  address: "Jl. Mawar no. 8 Br. Gunaksa, Cempaga, Bangli",
 
   mapsUrl:
-    "https://maps.app.goo.gl/uBSv63uno2yZhWnz5",
+    "https://maps.app.goo.gl/yCtME4vnahJkatJe7",
 
 
   // MUSIK
