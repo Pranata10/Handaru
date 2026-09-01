@@ -22,7 +22,7 @@ const CONFIG = {
 
   eventDateTime: "2026-09-02T08:00:00+08:00",
 
-  venue: "Gria Giri Jati Soetha Sentana",
+  venue: "Rumah Kediaman Keluarga",
 
   address: "Jl. Mawar no. 8 Br. Gunaksa, Cempaga, Bangli",
 
