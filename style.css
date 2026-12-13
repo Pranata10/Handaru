@@ -1,5 +1,5 @@
 /* =========================================================
-   UNDANGAN TIGA BULANAN BALI
+   UNDANGAN 1 OTON BALI
    Tema: Elegant Bali / Dark Maroon / Gold
    ========================================================= */
 
@@ -19,7 +19,9 @@
   --sans: "Montserrat", Arial, sans-serif;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -137,8 +139,8 @@ a {
   font-family: var(--serif);
   font-weight: 500;
   font-size: clamp(65px, 11vw, 122px);
-  line-height: .78;
-  letter-spacing: -.035em;
+  line-height: .88;
+  letter-spacing: .01em;
 }
 
 .divider {
@@ -341,9 +343,18 @@ a {
   max-width: 520px;
   margin: 48px auto 0;
 }
+
 #babyName {
-  white-space: nowrap;
-  font-size: 32px;
+  font-size: clamp(24px, 4.2vw, 34px);
+  line-height: 1.2;
+}
+
+#babyParents {
+  margin: 14px auto 8px;
+  line-height: 1.8;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
 }
 
 .baby-photo {
@@ -890,6 +901,11 @@ blockquote {
 
   .event-card-wide {
     grid-column: auto;
+  }
+
+  #babyName {
+    white-space: normal;
+    font-size: clamp(22px, 6vw, 30px);
   }
 
   .countdown strong {
