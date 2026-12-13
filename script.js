@@ -25,7 +25,7 @@ const CONFIG = {
 
   eventDateTime: "2026-12-16T10:00:00+08:00",
 
-  venue: "Gria Giri Jati Soetha Sentana",
+  venue: "Tempat Kediaman",
 
   address: "Jl. Mawar No. 8 Br. Gunaksa, Cempaga, Bangli",
 
