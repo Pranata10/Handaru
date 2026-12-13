@@ -15,7 +15,7 @@ const CONFIG = {
   parentsText:
     "Bapak Kadek Yuda Kumala T.D & Ibu Anak Agung Istri Regitha Cahyani",
 
-  birthDateText: "Lahir pada 20 Juni 2026",
+  birthDateText: "Lahir pada 20 Mei 2026",
 
 
   // DATA ACARA
