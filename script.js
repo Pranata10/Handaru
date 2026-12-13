@@ -1,5 +1,5 @@
 /* =========================================================
-   UNDANGAN TIGA BULANAN BALI
+   UNDANGAN 1 OTON BALI
    ========================================================= */
 
 
@@ -12,19 +12,22 @@ const CONFIG = {
   // DATA BAYI
   babyName: "Putu Redagata Handaru Basundara",
 
-  birthDateText: "Lahir pada 20 Mei 2026",
+  parentsText:
+    "Bapak Kadek Yuda Kumala T.D & Ibu Anak Agung Istri Regitha Cahyani",
+
+  birthDateText: "Lahir pada 20 Juni 2026",
 
 
   // DATA ACARA
-  eventDateText: "Rabu, 2 September 2026",
+  eventDateText: "Rabu, 16 Desember 2026",
 
-  eventTime: "9.00 WITA – selesai",
+  eventTime: "10.00 WITA – selesai",
 
-  eventDateTime: "2026-09-02T08:00:00+08:00",
+  eventDateTime: "2026-12-16T10:00:00+08:00",
 
-  venue: "Rumah Kediaman Keluarga",
+  venue: "Gria Giri Jati Soetha Sentana",
 
-  address: "Jl. Mawar no. 8 Br. Gunaksa, Cempaga, Bangli",
+  address: "Jl. Mawar No. 8 Br. Gunaksa, Cempaga, Bangli",
 
   mapsUrl:
     "https://maps.app.goo.gl/yCtME4vnahJkatJe7",
@@ -80,6 +83,15 @@ function applyConfig() {
   if (babyName) {
     babyName.textContent =
       CONFIG.babyName;
+  }
+
+
+  const babyParents =
+    $("#babyParents");
+
+  if (babyParents && CONFIG.parentsText) {
+    babyParents.textContent =
+      CONFIG.parentsText;
   }
 
 
